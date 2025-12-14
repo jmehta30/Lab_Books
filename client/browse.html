@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Browse Books</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+    <script src="js/browse_books.js"></script>
+</head>
+
+<body ng-app="browseBooksApp" ng-controller="browseBooksCtrl">
+
+    <div style="font-size: 24px; width: 600px;">
+
+        <div>
+            <label>Book Title:</label>
+            <label style="margin-left: 20px; color: blue;">{{obj.bookTitle}}</label>
+        </div>
+
+        <div>
+            <label>Author:</label>
+            <label style="margin-left: 20px; color: blue;">{{obj.author}}</label>
+        </div>
+
+        <div>
+            <label>Publisher:</label>
+            <label style="margin-left: 20px; color: blue;">{{obj.publisher}}</label>
+        </div>
+
+        <div>
+            <label>Year Published:</label>
+            <label style="margin-left: 20px; color: blue;">{{obj.yearPublished}}</label>
+        </div>
+
+        <div>
+            <label>ISBN:</label>
+            <label style="margin-left: 20px; color: blue;">{{obj.isbn}}</label>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <button ng-click="changeBook(-1)" ng-hide="hidePrev">&lt;&lt; Previous</button>
+            <button ng-click="changeBook(1)" ng-hide="hideNext" style="margin-left: 20px;">Next &gt;&gt;</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
